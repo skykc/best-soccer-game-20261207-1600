@@ -1,8 +1,8 @@
 # DERBY SENJA — The Through Line
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/skykc/best-soccer-game-20261207-1600/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/skykc/best-soccer-game-20261207-1600/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/skykc/best-soccer-game-20261207-1600/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/skykc/best-soccer-game-20261207-1600/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 Game sepak bola desktop untuk bounty [Make the best soccer game](https://make.fun/bounty/best-soccer-game-20261207-1600) — Liga Senja, 12 klub fiktif, 32 pemain bernama, 3 kondisi lapangan, 2 babak × 45 menit.
 
@@ -50,3 +50,7 @@ Tiap file satu tugas, dinamai sesuai mekaniknya: `throughLine.js`, `passLane.js`
 ## Penyerahan
 
 `main.ts` (Node 22, stdlib saja) menyalin `game/` + `screenshots/` ke `/output` (atau `MAKEFUN_OUTPUT_DIR`) dan menulis `dossier.json` lewat `buildDossier` dari `vendor/makefun-game.ts`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=6en97dxm&utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>
